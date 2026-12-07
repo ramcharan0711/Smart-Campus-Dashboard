@@ -38,3 +38,14 @@ A responsive campus dashboard website designed to provide students with campus i
 - Light Mode
 - Dark Mode
 - Mobile View
+
+## Lab Submission
+
+Lab Experiment 4: Modern CSS - Theming, Motion & Dark Mode.
+
+Project: Smart Campus Dashboard
+
+Branch: experiment-4
+
+This project demonstrates reusable CSS variables, light and dark themes, animations, hover effects, container queries and responsive design.
+
